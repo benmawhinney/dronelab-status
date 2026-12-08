@@ -1,31 +1,27 @@
-# Change these first
-owner: upptime # Your GitHub organization or username, where this repository lives
-repo: upptime # The name of this repository
+# Upptime: https://upptime.js.org/docs/configuration
+owner: benmawhinney
+repo: dronelab-status
 
 sites:
-  - name: Google
-    url: https://www.google.com
-  - name: Wikipedia
-    url: https://en.wikipedia.org
-  - name: Hacker News
-    url: https://news.ycombinator.com
-  - name: Secret Site
-    url: $SECRET_SITE
+  - name: Website
+    url: https://www.dronelab.io/
+  - name: Map viewer
+    url: https://www.dronelab.io/map/view/e0c310b985354ddf9df2ba7518beb169
+  - name: Map tiles
+    url: https://d33u42p0c47g0p.cloudfront.net/ac219a97f576485b88c63a548395fb99/tile.index
 
 status-website:
-  # Add your custom domain name, or remove the `cname` line if you don't have a domain
-  # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
-  cname: demo.upptime.js.org
-  # baseUrl: /your-repo-name
-  logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
-  name: Upptime
-  introTitle: "**Upptime** is the open-source uptime monitor and status page, powered entirely by GitHub."
-  introMessage: This is a sample status page which uses **real-time** data from our [GitHub repository](https://github.com/upptime/upptime). No server required — just GitHub Actions, Issues, and Pages. [**Get your own for free**](https://github.com/upptime/upptime)
+  cname: status.dronelab.io
+  logoUrl: https://www.dronelab.io/ico/favicon.png
+  favicon: https://www.dronelab.io/ico/favicon.png
+  name: DroneLab status
+  introTitle: "**DroneLab** service status"
+  introMessage: "Checked every 5 minutes: the website, the map viewer and the map tiles. Problems? Email [info@dronelab.io](mailto:info@dronelab.io)."
   navbar:
     - title: Status
       href: /
-    - title: GitHub
-      href: https://github.com/$OWNER/$REPO
+    - title: DroneLab
+      href: https://www.dronelab.io/
 
-# Upptime also supports notifications, assigning issues, and more
-# See https://upptime.js.org/docs/configuration
+i18n:
+  footer: "Powered by [Upptime](https://upptime.js.org)"
